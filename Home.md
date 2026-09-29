@@ -1,0 +1,1 @@
+SAE Spawn Alarm watches the Steal An Egg radar and rings a loud alarm when a Secret, Eternal, or Divine egg spawns in a biome nest. Each rarity has its own tone, and it keeps ringing until you dismiss it, even if the screen is off.
